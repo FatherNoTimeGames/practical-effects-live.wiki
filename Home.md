@@ -1,13 +1,10 @@
-# Home
-
-Status: Active Game Design Document (WIP).
-
 ## **Working Title:** Practical Effects: LIVE!
 
 ## Game Summary
 (To be determined at the end of the design phase).
 
-- [[Design Principles]] - The non-negotiable rules and priorities that filter every design decision.
+## [[Design Principles]] 
+The non-negotiable rules and priorities that filter every design decision.
 
 ## Pillar 1: Game Overview
 The foundational vision, tone, and narrative wrapper of the game.
