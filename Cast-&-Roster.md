@@ -17,7 +17,7 @@ There are no generic classes. Every character is a specific individual with a un
 * [Empty Slot]
 
 ### The Blenders (Melee DPS)
-* [Empty Slot] x5
+* [[Slippery Pete]]
 
 ### The Triggers (Ranged DPS)
 * [Empty Slot] x5
