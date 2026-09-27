@@ -5,25 +5,22 @@
 **Role:** Fixer (Support / Control)
 **Status:** WIP
 
-## Garden Bed Rules
-* **Visibility:** Garden Beds are visible to all units.
-* **Durability:** Garden Beds cannot be destroyed, removed, or consumed by external effects.
-* **Expiration:** Normal Garden Beds expire at the end of Mabel's next turn. Anchored Garden Beds expire immediately after Hold the Row resolves or is cancelled.
+## Innate Abilities
 
-## Passive: Trellis Support
+### Passive: Trellis Support
 Allies standing on one of Mabel's Garden Beds spend only 1 AP to stand up from Prone instead of 2 AP.
 
-## Active 1: Lay Groundcover — 1 AP
+### Active 1: Lay Groundcover — 1 AP
 Place a Garden Bed within 8 meters.
 
-## Active 2: Transplant — 2 AP
+### Active 2: Transplant — 2 AP
 Move one ally within 10 meters to one of Mabel's non-Anchored Garden Beds within 10 meters. The Garden Bed remains in place. The ally is not knocked Prone from this movement unless they were already Prone.
 
 This is a Relocation effect. It does not trigger collision or Impact Damage.
 
 If the ally is Grappled, the Grapple is broken and the ally is knocked Prone.
 
-## Ultimate: Hold the Row — 4 AP, cooldown 3 turns after resolution
+### Ultimate: Hold the Row — 4 AP, cooldown 3 turns after resolution
 Target one enemy within 10 meters.
 
 If there is an active, non-Anchored Garden Bed within 10 meters of the target, the nearest one becomes the Anchor Garden Bed. Otherwise, place a Garden Bed at the target's position. The Anchor Garden Bed becomes Anchored.
@@ -37,6 +34,11 @@ Hold the Row can target Grappled enemies.
 If Mabel or the target is Disabled or Eliminated before resolution, Tied ends without Reclaim, and the Anchor Garden Bed expires immediately.
 
 If the target does not move more than 1 meter, Tied ends without Reclaim at the start of Mabel's next turn, and the Anchor Garden Bed expires immediately.
+
+## Garden Bed Rules
+* **Visibility:** Garden Beds are visible to all units.
+* **Durability:** Garden Beds cannot be destroyed, removed, or consumed by external effects.
+* **Expiration:** Normal Garden Beds expire at the end of Mabel's next turn. Anchored Garden Beds expire immediately after Hold the Row resolves or is cancelled.
 
 ## Lore
 After her husband fell into a coma, Mabel began gardening. For ten years she found companionship in her plants. Then her husband died, leaving unmanageable medical bills. The Scientist pitched her a botany competition. He told her she could become closer to plants than any human had ever been. She believed him.
