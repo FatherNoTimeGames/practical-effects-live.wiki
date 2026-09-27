@@ -10,7 +10,7 @@ The game features a launch roster of **25 to 30 unique characters** (The Asylum 
 There are no generic classes. Every character is a specific individual with a unique name, backstory, personality, and innate mutant ability. Each character has their own dedicated design page below.
 
 ### The Meat-Shields (Tanks)
-* [[Barnaby|Barnaby]] (WIP)
+* [[Barnaby Bear]] (WIP)
 * [Empty Slot]
 * [Empty Slot]
 * [Empty Slot]
