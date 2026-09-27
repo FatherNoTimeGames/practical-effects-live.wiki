@@ -8,7 +8,7 @@
 
 ## Visual Hook
 
-Mabel is an older gardener. She wears worn overalls, a faded sun hat, gloves, and dirt-stained work clothes. Her body has been mutated with creeping vines, small flowers, seed pods, twine-like tendrils, and root grafts. She does not carry a weapon. Her abilities grow from her body and from the ground itself.
+Mabel is an older gardener. She wears worn overalls, a faded sun hat, gloves, and dirt-stained work clothes. Her body has been mutated with creeping vines, small flowers, seed pods, twine-like tendrils, and root grafts. Her abilities grow from her body and from the ground itself.
 
 Her visual identity should read as:
 
